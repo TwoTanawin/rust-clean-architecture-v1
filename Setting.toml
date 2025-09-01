@@ -1,0 +1,10 @@
+[server]
+port = 80
+
+[database]
+host = "localhost"
+port = 5435
+user = "admin"
+password = "password"
+dbname = "clean_arch_db"
+schema = "public"

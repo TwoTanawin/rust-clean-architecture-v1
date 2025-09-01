@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  clean_arch_db:
+    image: postgres:16
+    container_name: clean_arch_db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: clean_arch_db
+    ports:
+      - "5435:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./db/initDB:/docker-entrypoint-initdb.d
+
+volumes:
+  postgres_data:
